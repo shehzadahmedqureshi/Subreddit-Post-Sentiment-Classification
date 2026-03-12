@@ -83,7 +83,7 @@ python -m spacy download en_core_web_sm
 
 The notebook reports multiple metrics to compare models, such as:
 
-- Accuracy, precision, recall, F\(_1\), F\(_\beta\)
+- Accuracy, precision, recall, F1
 - Confusion matrices
 - PrettyTable summaries of model performance
 - Label distribution plots and other visualizations

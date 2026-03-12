@@ -10,7 +10,7 @@ It loads labeled Reddit data, performs text preprocessing (tokenization, stop-wo
   - Loading training, validation, and test datasets
   - Text preprocessing with `spaCy` and `nltk`
   - Feature extraction with `CountVectorizer` and `TfidfVectorizer`
-  - Model training and hyperparameter search (Logistic Regression, SVM, MLP, etc.)
+  - Model training (Logistic Regression, SVM, MLP, etc.)
   - Evaluation metrics, tables, and plots
 
 ### Data
